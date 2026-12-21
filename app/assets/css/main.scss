@@ -4,7 +4,31 @@ body {
   font-family: "Geist", serif;
   font-optical-sizing: auto;
   font-style: normal;
-  @apply font-light
+  @apply font-light text-slate-700
+}
+
+.experience-content {
+  @apply text-sm leading-relaxed text-slate-600;
+}
+
+.experience-content h2 {
+  @apply mb-2 mt-4 text-sm font-semibold text-slate-800;
+}
+
+.experience-content h4 {
+  @apply mb-1 mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+.experience-content ul {
+  @apply list-disc pl-4;
+}
+
+.experience-content li {
+  @apply mb-1;
+}
+
+.experience-content a {
+  @apply text-[#7169f5] hover:underline;
 }
 
 ::-webkit-scrollbar {

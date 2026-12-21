@@ -11,6 +11,11 @@ export default defineContentConfig({
                 imageSrc: z.string(),
                 projectTag: z.string(),
                 aiTag: z.enum(['oui', 'non']),
+                images: z.array(z.object({
+                    src: z.string(),
+                    alt: z.string(),
+                    caption: z.string(),
+                })),
             })
         }),
         experiences: defineCollection({

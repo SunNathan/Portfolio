@@ -1,20 +1,18 @@
 <template>
   <UiCardContainer>
-    <h2 class="mb-4">Experiences</h2>
-    <span v-for="experience in experiences" :key="experience.id">
-          <SidebarExperienceItem :title="experience.jobTitle"
-                                 :dateRange="experience.dateRange"
-                                 :imageAlt="experience.imageAlt"
-                                 :imageSrc="experience.imageSrc"
-                                 :linkText="experience.linkText"
-                                 :linkUrl="experience.linkUrl"
-          >
-
-              <ContentRenderer :value="experience"/>
-
-    </SidebarExperienceItem>
-    </span>
-
+    <h2 class="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Expériences</h2>
+    <div v-for="experience in experiences" :key="experience.id">
+      <SidebarExperienceItem
+          :title="experience.jobTitle"
+          :date-range="experience.dateRange"
+          :image-alt="experience.imageAlt"
+          :image-src="experience.imageSrc"
+          :link-text="experience.linkText"
+          :link-url="experience.linkUrl"
+      >
+        <ContentRenderer :value="experience"/>
+      </SidebarExperienceItem>
+    </div>
   </UiCardContainer>
 </template>
 

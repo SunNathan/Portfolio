@@ -4,6 +4,28 @@ slug: school_movies
 imageSrc: /images/realisations/school_movies/notebook-intro.png
 projectTag: etudes
 aiTag: non
+images:
+  - src: "/images/realisations/school_movies/notebook-intro.png"
+    alt: "Introduction du notebook Student Performance"
+    caption: "Introduction du notebook"
+  - src: "/images/realisations/school_movies/notebook-analyse.png"
+    alt: "Analyse de Hours_Studied"
+    caption: "Analyse des variables"
+  - src: "/images/realisations/school_movies/notebook-regression.png"
+    alt: "Régression linéaire et présence"
+    caption: "Régression linéaire"
+  - src: "/images/realisations/school_movies/movies-notebook.png"
+    alt: "Notebook d'analyse des films"
+    caption: "Notebook films"
+  - src: "/images/realisations/school_movies/StudentPerf_c070_0.png"
+    alt: "Nuage de points présence et score"
+    caption: "Présence et score à l'examen"
+  - src: "/images/realisations/school_movies/StudentPerf_c076_0.png"
+    alt: "Nuage de points heures d'étude et score"
+    caption: "Heures d'étude et score à l'examen"
+  - src: "/images/realisations/school_movies/StudentPerf_c081_0.png"
+    alt: "Nuage de points scores précédents et score"
+    caption: "Scores précédents et score à l'examen"
 ---
 Code source privé
 
@@ -22,19 +44,3 @@ Dans le cadre d'un module de data science, nous avons travaillé sur deux notebo
 Le notebook réalise une analyse exploratoire des variables, des visualisations et des régressions linéaires, puis compare plusieurs modèles avec scikit-learn (VotingRegressor, Bagging, GradientBoostingRegressor, Stacking). Il expérimente ensuite des réseaux de neurones avec TensorFlow/Keras et une conversion du problème en classification à 3 puis 5 classes.
 
 Le second notebook, basé sur un dataset de films, explore la relation entre budget et revenus avec pandas et Matplotlib. Les captures présentées ci-dessous sont des extraits des notebooks exécutés.
-
-## Images
-Introduction du notebook
-![Introduction du notebook Student Performance](/images/realisations/school_movies/notebook-intro.png)
-Analyse des variables
-![Analyse de Hours_Studied](/images/realisations/school_movies/notebook-analyse.png)
-Régression linéaire
-![Régression linéaire et présence](/images/realisations/school_movies/notebook-regression.png)
-Notebook films
-![Notebook d'analyse des films](/images/realisations/school_movies/movies-notebook.png)
-Présence et score à l'examen
-![Nuage de points présence et score](/images/realisations/school_movies/StudentPerf_c070_0.png)
-Heures d'étude et score à l'examen
-![Nuage de points heures d'étude et score](/images/realisations/school_movies/StudentPerf_c076_0.png)
-Scores précédents et score à l'examen
-![Nuage de points scores précédents et score](/images/realisations/school_movies/StudentPerf_c081_0.png)
