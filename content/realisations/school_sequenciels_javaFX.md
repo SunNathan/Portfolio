@@ -3,6 +3,7 @@ title: Application Séquentiels JavaFX
 slug: school_sequenciels_javafx
 imageSrc: /images/realisations/school_sequenciels_javafx/0.png
 projectTag: etudes
+aiTag: non
 ---
 [Voir le code sur GitHub](https://github.com/Sunnathan-School/TP_Sequenciels_JavaFX)
 

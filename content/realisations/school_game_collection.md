@@ -3,6 +3,7 @@ title: Site Web "Game Collection"
 slug: school_game_collection
 imageSrc: /images/realisations/school_game_collection/home_with_game.png
 projectTag: etudes
+aiTag: non
 ---
 [Voir le code sur GitHub](https://github.com/Sunnathan-School/game_collection)
 

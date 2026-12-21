@@ -10,6 +10,7 @@ export default defineContentConfig({
                 slug: z.string(),
                 imageSrc: z.string(),
                 projectTag: z.string(),
+                aiTag: z.enum(['oui', 'non']),
             })
         }),
         experiences: defineCollection({
